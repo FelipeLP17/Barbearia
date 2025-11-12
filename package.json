@@ -1,0 +1,13 @@
+{
+  "name": "barbearia-seu-juca",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init",
+    "seed": "ts-node --transpile-only prisma/seed.ts"
+  }
+}
